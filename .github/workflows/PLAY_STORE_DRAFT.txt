@@ -1,0 +1,12 @@
+APP NAME: Ludo Fam King
+SHORT DESCRIPTION: Royal-style offline Ludo for 2 to 4 players on one device.
+FULL DESCRIPTION (DRAFT):
+Enjoy a royal-themed local Ludo experience with Ludo Fam King. Choose 2, 3 or 4 players and take turns on the same device. Your profile and local game progress are stored on your device. No online multiplayer is included in this version.
+
+FEATURES (CURRENT PROTOTYPE):
+- Royal-themed home screen
+- Local pass-and-play mode for 2–4 players
+- Local profile, coins and history
+- No real-money play or cash prizes
+
+IMPORTANT: This is draft store text only. Verify every feature, complete gameplay testing, and ensure the final listing accurately describes the released build before submission.

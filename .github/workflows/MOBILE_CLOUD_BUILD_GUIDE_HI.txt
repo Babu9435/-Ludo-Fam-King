@@ -1,0 +1,11 @@
+LUDO FAM KING - MOBILE CLOUD BUILD (HINDI)
+
+1. GitHub repository ke Code page par Upload files kholen.
+2. Is ZIP ko phone me extract karein.
+3. Extracted Ludo_Fam_King_Final folder ke ANDAR ki sabhi files aur folders upload karein. .github folder bhi zaroor upload karein. ZIP file ko seedha upload na karein.
+4. Commit changes dabayein.
+5. Repository me Actions tab kholen.
+6. Build Ludo Fam King APK workflow select karein aur Run workflow dabayein.
+7. Build complete hone par workflow run kholen, Artifacts me Ludo-Fam-King-debug-APK download karein aur ZIP extract karke app-debug.apk paayein.
+
+NOTE: Yeh debug/test APK hai. Play Store ke liye signed release AAB, testing aur policy checks alag se karne honge.
